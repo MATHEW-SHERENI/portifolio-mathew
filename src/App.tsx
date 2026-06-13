@@ -238,16 +238,7 @@ function App() {
               
             </div>
           </article>
-          <a href="#" className="project-card">
-            <h3>Email Assistant</h3>
-            <p className="project-desc">Java/Spring Boot email assistant web app that helps reply to Gmail messages using Google's Gemini AI for smart email composition.</p>
-            <div className="tags">
-              <span className="tag">Java</span>
-              <span className="tag">Spring Boot</span>
-              <span className="tag">Gemini AI</span>
-              <span className="tag">Gmail API</span>
-            </div>
-          </a>
+        
           <a
             href="https://cancerrehabafrica.org/"
             className="project-card project-card-featured"
