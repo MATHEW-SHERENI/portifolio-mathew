@@ -413,6 +413,15 @@
     );
   }
 
+  .project-visual-anrcsr {
+    background: linear-gradient(
+      145deg,
+      #3b0764 0%,
+      #6b21a8 50%,
+      #a855f7 100%
+    );
+  }
+
   .project-visual-badge {
     position: absolute;
     top: 16px;

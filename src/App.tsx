@@ -13,10 +13,10 @@ const ROLES = [
   'Software Engineer',
   'Tech lead',
   'DevOps Engineer',
-  'Backend developer',
-  'Open-source contributor',
+  'Backend Developer',
+  'Open-source Contributor',
   'Mentor',
-  'Team builder',
+  'Team Builder',
 ]
 
 function RoleLine() {
@@ -235,6 +235,7 @@ function App() {
                   GitHub →
                 </a>
               </div>
+              
             </div>
           </article>
           <a href="#" className="project-card">
@@ -245,6 +246,34 @@ function App() {
               <span className="tag">Spring Boot</span>
               <span className="tag">Gemini AI</span>
               <span className="tag">Gmail API</span>
+            </div>
+          </a>
+          <a
+            href="https://cancerrehabafrica.org/"
+            className="project-card project-card-featured"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div className="project-visual project-visual-anrcsr" aria-hidden="true">
+              <span className="project-visual-badge">Live</span>
+              <span className="project-visual-kicker">Healthcare network</span>
+              <span className="project-visual-title">ANRCSR</span>
+              <span className="project-visual-sub">African Network for Research in Cancer Survivorship &amp; Rehabilitation</span>
+            </div>
+            <div className="project-body">
+              <h3>African Network for Research in Cancer Survivorship &amp; Rehabilitation</h3>
+              <p className="project-desc">
+                Built the platform for Africa&apos;s pan-continental network connecting researchers,
+                clinicians, and survivors advancing cancer rehabilitation and survivorship outcomes
+                across English, French, Portuguese, and Kiswahili communities.
+              </p>
+              <div className="tags">
+                <span className="tag">Web Development</span>
+                <span className="tag">Responsive UI</span>
+                <span className="tag">Healthcare</span>
+                <span className="tag">Africa</span>
+              </div>
+              <span className="project-cta">Visit cancerrehabafrica.org →</span>
             </div>
           </a>
         </div>
