@@ -267,6 +267,35 @@ function App() {
               <span className="project-cta">Visit cancerrehabafrica.org →</span>
             </div>
           </a>
+          <a
+            href="https://ecommerce-frontend-spring-2026.pages.dev/"
+            className="project-card project-card-featured"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div className="project-visual project-visual-smartcart" aria-hidden="true">
+              <span className="project-visual-badge">Live</span>
+              <span className="project-visual-kicker">E-commerce platform</span>
+              <span className="project-visual-title">Smartcart</span>
+              <span className="project-visual-sub">Full-stack online store with AI chatbot &amp; Stripe payments</span>
+            </div>
+            <div className="project-body">
+              <h3>Smartcart — Full-Stack E-Commerce App</h3>
+              <p className="project-desc">
+                Built during Principles of Software Development — a full-stack online store with
+                product browsing, cart management, Stripe-integrated checkout, and a Spring AI
+                chatbot for customer support. React frontend, Spring Boot backend, PostgreSQL database.
+              </p>
+              <div className="tags">
+                <span className="tag">Spring Boot</span>
+                <span className="tag">React</span>
+                <span className="tag">PostgreSQL</span>
+                <span className="tag">Stripe</span>
+                <span className="tag">Spring AI</span>
+              </div>
+              <span className="project-cta">Visit Smartcart →</span>
+            </div>
+          </a>
         </div>
       </section>
 
