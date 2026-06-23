@@ -240,6 +240,48 @@ function App() {
           </article>
         
           <a
+            href="https://opensource.unicc.org/open-source-united-initiative/un-tech-over-2026/challenge-2/challenge-3-agentic-copilots-and-analytic-intelligence/the-7th-committee.git"
+            className="project-card project-card-featured"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div className="project-visual project-visual-evidence" aria-hidden="true">
+              <span className="project-visual-badge">Hackathon</span>
+              <span className="project-visual-kicker">UN Tech Over · OSS Week</span>
+              <span className="project-visual-title">Evidence Workbench</span>
+              <span className="project-visual-sub">Local-first, fully cited, reproducible AI copilot for UN data</span>
+            </div>
+            <div className="project-body">
+              <h3>Evidence Workbench — Trust-Signalling AI Copilot</h3>
+              <p className="project-desc">
+                Built for the UN Tech Over Hackathon during UN Open Source Software Week. Ask a
+                policy question (e.g. child stunting in Nigeria vs. its neighbours) and six AI
+                agents plan, retrieve, ground, verify, write, and critique an answer — every claim
+                links to its exact data point and can be re-checked live. The language model runs
+                entirely on-box, so sensitive data never leaves the machine: grounded &amp; cited
+                from a local facts store, local-first with a structural egress guard, and a
+                deterministic eval scorecard for reproducibility.
+              </p>
+              <p className="project-desc">
+                <strong>My role:</strong> the retrieval layer, the 8-tab FastAPI + JS workbench, and
+                the demo trust-signalling panels (live reproduce, evidence trace, metadata
+                inspection) — all shipped with tests behind CI.
+              </p>
+              <div className="tags">
+                <span className="tag">Python</span>
+                <span className="tag">FastAPI</span>
+                <span className="tag">DuckDB</span>
+                <span className="tag">FastMCP</span>
+                <span className="tag">Multi-Agent</span>
+                <span className="tag">vLLM + LiteLLM</span>
+                <span className="tag">BM25 / Hybrid Retrieval</span>
+                <span className="tag">pytest (~1,100)</span>
+                <span className="tag">GitLab CI</span>
+              </div>
+              <span className="project-cta">View GitLab repo →</span>
+            </div>
+          </a>
+          <a
             href="https://cancerrehabafrica.org/"
             className="project-card project-card-featured"
             target="_blank"
