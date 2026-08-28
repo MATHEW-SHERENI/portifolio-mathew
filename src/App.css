@@ -309,6 +309,37 @@
     }
   }
 
+  .project-card-detail {
+    display: flex;
+    flex-direction: column;
+
+    .project-kicker {
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .project-highlights {
+      margin: 8px 0 18px;
+      padding-left: 18px;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 145%;
+
+      li + li {
+        margin-top: 6px;
+      }
+    }
+
+    .tags {
+      margin-top: auto;
+    }
+  }
+
   .project-card-with-preview {
     padding: 0;
     overflow: hidden;
@@ -410,24 +441,6 @@
       #0d4f3c 0%,
       #1a7a5e 45%,
       #2d9b78 100%
-    );
-  }
-
-  .project-visual-anrcsr {
-    background: linear-gradient(
-      145deg,
-      #3b0764 0%,
-      #6b21a8 50%,
-      #a855f7 100%
-    );
-  }
-
-  .project-visual-smartcart {
-    background: linear-gradient(
-      145deg,
-      #0f172a 0%,
-      #1e3a5f 50%,
-      #2563eb 100%
     );
   }
 

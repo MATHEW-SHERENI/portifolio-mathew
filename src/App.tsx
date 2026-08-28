@@ -183,16 +183,21 @@ function App() {
               <span className="tag">OSS</span>
             </div>
           </a>
-          <a href="#" className="project-card">
-            <h3>Research Assistant</h3>
-            <p className="project-desc">Chrome extension leveraging Java, Spring Boot, and Google Gemini API to provide AI-powered summaries of large web texts, streamlining academic research workflows.</p>
+          <article className="project-card project-card-detail">
+            <p className="project-kicker">Cloud &amp; Data Engineering</p>
+            <h3>Cloud Database Migration</h3>
+            <ul className="project-highlights">
+              <li>Migrated a large-scale database to a cloud platform while minimizing downtime and data loss.</li>
+              <li>Collaborated with cross-functional teams to develop the migration plan and optimize performance.</li>
+              <li>Implemented robust testing strategies to validate data integrity and consistency.</li>
+            </ul>
             <div className="tags">
-              <span className="tag">Java</span>
-              <span className="tag">Spring Boot</span>
-              <span className="tag">Gemini AI</span>
-              <span className="tag">Chrome Extension</span>
+              <span className="tag">Database Migration</span>
+              <span className="tag">Cloud</span>
+              <span className="tag">Data Integrity</span>
+              <span className="tag">Testing</span>
             </div>
-          </a>
+          </article>
           <article className="project-card project-card-with-preview">
             <a
               href="https://real-time-chat-web-app-bqsb.onrender.com"
@@ -281,63 +286,36 @@ function App() {
               <span className="project-cta">View GitLab repo →</span>
             </div>
           </a>
-          <a
-            href="https://cancerrehabafrica.org/"
-            className="project-card project-card-featured"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div className="project-visual project-visual-anrcsr" aria-hidden="true">
-              <span className="project-visual-badge">Live</span>
-              <span className="project-visual-kicker">Healthcare network</span>
-              <span className="project-visual-title">ANRCSR</span>
-              <span className="project-visual-sub">African Network for Research in Cancer Survivorship &amp; Rehabilitation</span>
+          <article className="project-card project-card-detail">
+            <p className="project-kicker">DevOps &amp; Cloud Infrastructure</p>
+            <h3>AWS CloudFormation</h3>
+            <ul className="project-highlights">
+              <li>Designed and implemented infrastructure as code using AWS CloudFormation.</li>
+              <li>Created CloudFormation templates for rapid deployment of complex applications.</li>
+              <li>Applied provisioning best practices to improve infrastructure reliability and scalability.</li>
+            </ul>
+            <div className="tags">
+              <span className="tag">AWS</span>
+              <span className="tag">CloudFormation</span>
+              <span className="tag">Infrastructure as Code</span>
+              <span className="tag">Scalability</span>
             </div>
-            <div className="project-body">
-              <h3>African Network for Research in Cancer Survivorship &amp; Rehabilitation</h3>
-              <p className="project-desc">
-                Built the platform for Africa&apos;s pan-continental network connecting researchers,
-                clinicians, and survivors advancing cancer rehabilitation and survivorship outcomes
-                across English, French, Portuguese, and Kiswahili communities.
-              </p>
-              <div className="tags">
-                <span className="tag">Web Development</span>
-                <span className="tag">Responsive UI</span>
-                <span className="tag">Healthcare</span>
-                <span className="tag">Africa</span>
-              </div>
-              <span className="project-cta">Visit cancerrehabafrica.org →</span>
+          </article>
+          <article className="project-card project-card-detail">
+            <p className="project-kicker">Observability &amp; Monitoring</p>
+            <h3>Centralized Logging with LogDNA</h3>
+            <ul className="project-highlights">
+              <li>Implemented a centralized logging solution to streamline log management and analysis.</li>
+              <li>Developed custom log-ingestion pipelines for diverse data sources.</li>
+              <li>Integrated LogDNA with monitoring tools to enable proactive issue resolution.</li>
+            </ul>
+            <div className="tags">
+              <span className="tag">LogDNA</span>
+              <span className="tag">Centralized Logging</span>
+              <span className="tag">Log Ingestion</span>
+              <span className="tag">Monitoring</span>
             </div>
-          </a>
-          <a
-            href="https://ecommerce-frontend-spring-2026.pages.dev/"
-            className="project-card project-card-featured"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div className="project-visual project-visual-smartcart" aria-hidden="true">
-              <span className="project-visual-badge">Live</span>
-              <span className="project-visual-kicker">E-commerce platform</span>
-              <span className="project-visual-title">Smartcart</span>
-              <span className="project-visual-sub">Full-stack online store with AI chatbot &amp; Stripe payments</span>
-            </div>
-            <div className="project-body">
-              <h3>Smartcart — Full-Stack E-Commerce App</h3>
-              <p className="project-desc">
-                Built during Principles of Software Development — a full-stack online store with
-                product browsing, cart management, Stripe-integrated checkout, and a Spring AI
-                chatbot for customer support. React frontend, Spring Boot backend, PostgreSQL database.
-              </p>
-              <div className="tags">
-                <span className="tag">Spring Boot</span>
-                <span className="tag">React</span>
-                <span className="tag">PostgreSQL</span>
-                <span className="tag">Stripe</span>
-                <span className="tag">Spring AI</span>
-              </div>
-              <span className="project-cta">Visit Smartcart →</span>
-            </div>
-          </a>
+          </article>
         </div>
       </section>
 
