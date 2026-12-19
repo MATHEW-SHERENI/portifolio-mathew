@@ -8,6 +8,7 @@ import csharpCertPreview from './assets/csharp-cert-preview.png'
 import oracleJavaBadge from './assets/oracle-java-badge.png'
 import oracleOciBadge from './assets/oracle-oci-badge.png'
 import realtimeChatPreview from './assets/realtime-chat-preview.png'
+import awsSaaCertPreview from './assets/aws-saa-cert-preview.png'
 
 const ROLES = [
   'Software Engineer',
@@ -286,6 +287,47 @@ function App() {
               <span className="project-cta">View GitLab repo →</span>
             </div>
           </a>
+          <a
+            href="https://github.com/MATHEW-SHERENI/Reliability_of_serverless_webApplications"
+            className="project-card project-card-featured"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div className="project-visual project-visual-serverless" aria-hidden="true">
+              <span className="project-visual-badge">Research</span>
+              <span className="project-visual-kicker">Saint Louis University · Web Technologies</span>
+              <span className="project-visual-title">Serverless Reliability</span>
+              <span className="project-visual-sub">When does a serverless API stop meeting its SLO, and what helps?</span>
+            </div>
+            <div className="project-body">
+              <h3>Reliability of Serverless Web Applications</h3>
+              <p className="project-desc">
+                A controlled study of when a serverless web API stops meeting its reliability
+                target, and which mechanisms help. A product-catalog API on AWS Lambda behind API
+                Gateway calls a fault-injected dependency across seven conditions (warm load,
+                cold-start bursts, a ramp to 2,000 req/s, transient faults, slow dependencies,
+                timeouts and a 1-minute outage), testing retries with backoff and jitter, an
+                in-function cache, a circuit breaker and idempotent orders.
+              </p>
+              <p className="project-desc">
+                <strong>Findings:</strong> retries rescued requests only under short transient
+                faults; the cache lowered cost everywhere without changing an SLO verdict; the
+                circuit breaker made failures fast but delayed recovery by up to 15 s. 165 runs,
+                reproducible end to end with one <code>make reproduce</code>.
+              </p>
+              <div className="tags">
+                <span className="tag">AWS Lambda</span>
+                <span className="tag">API Gateway</span>
+                <span className="tag">DynamoDB</span>
+                <span className="tag">Terraform</span>
+                <span className="tag">k6 Load Testing</span>
+                <span className="tag">Python</span>
+                <span className="tag">Fault Injection</span>
+                <span className="tag">SLOs</span>
+              </div>
+              <span className="project-cta">View GitHub repo →</span>
+            </div>
+          </a>
           <article className="project-card project-card-detail">
             <p className="project-kicker">DevOps &amp; Cloud Infrastructure</p>
             <h3>AWS CloudFormation</h3>
@@ -438,6 +480,23 @@ function App() {
           <h2>Certifications</h2>
         </div>
         <div className="certifications">
+          <a
+            href="https://aws.amazon.com/verification"
+            className="cert cert-with-preview"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Validation number: 1a92e73b92144a53876233cf3007d617"
+          >
+            <img
+              src={awsSaaCertPreview}
+              alt="AWS Certified Solutions Architect – Associate certificate awarded to Mathew Shereni, August 18, 2026"
+              className="cert-preview"
+            />
+            <span className="cert-label">AWS Certified Solutions Architect – Associate</span>
+            <span className="cert-meta">
+              Amazon Web Services · Aug 2026 – Aug 2029 · Validation no. 1a92e73b92144a53876233cf3007d617 · Verify →
+            </span>
+          </a>
           <a
             href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=6467BA695BF5817D6F80AA0B6E8E0EBE8E9E20A0E2DBCD1FFB6CAFC91157AD4B"
             className="cert cert-with-preview"

@@ -453,6 +453,15 @@
     );
   }
 
+  .project-visual-serverless {
+    background: linear-gradient(
+      145deg,
+      #1f1305 0%,
+      #9a3412 50%,
+      #ea580c 100%
+    );
+  }
+
   .project-visual-badge {
     position: absolute;
     top: 16px;
@@ -705,6 +714,7 @@
     font-size: 12px;
     color: var(--text);
     font-family: var(--sans);
+    overflow-wrap: anywhere;
   }
 }
 
