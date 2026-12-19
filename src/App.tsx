@@ -174,9 +174,23 @@ function App() {
               <span className="project-cta">Visit zjspt.org →</span>
             </div>
           </a>
-          <a href="https://github.com/oss-slu/material-derailleur" className="project-card" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://github.com/oss-slu/material-derailleur"
+            className="project-card project-card-detail project-card-half"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <p className="project-kicker">Open Source · Tech Lead</p>
             <h3>Material-Derailleur</h3>
-            <p className="project-desc">Open-source Donation Management System. Leading backend, contributor onboarding, and architectural decisions as Tech Lead.</p>
+            <p className="project-desc">
+              Open-source Donation Management System built in Saint Louis University&apos;s
+              open-source program.
+            </p>
+            <ul className="project-highlights">
+              <li>Lead backend development and architectural decisions as Tech Lead.</li>
+              <li>Coordinate contributor onboarding and repository maintenance.</li>
+              <li>Review and merge updates involving containers, dependency maintenance, and test coverage.</li>
+            </ul>
             <div className="tags">
               <span className="tag">Spring Boot</span>
               <span className="tag">Java</span>
@@ -184,22 +198,7 @@ function App() {
               <span className="tag">OSS</span>
             </div>
           </a>
-          <article className="project-card project-card-detail">
-            <p className="project-kicker">Cloud &amp; Data Engineering</p>
-            <h3>Cloud Database Migration</h3>
-            <ul className="project-highlights">
-              <li>Migrated a large-scale database to a cloud platform while minimizing downtime and data loss.</li>
-              <li>Collaborated with cross-functional teams to develop the migration plan and optimize performance.</li>
-              <li>Implemented robust testing strategies to validate data integrity and consistency.</li>
-            </ul>
-            <div className="tags">
-              <span className="tag">Database Migration</span>
-              <span className="tag">Cloud</span>
-              <span className="tag">Data Integrity</span>
-              <span className="tag">Testing</span>
-            </div>
-          </article>
-          <article className="project-card project-card-with-preview">
+          <article className="project-card project-card-with-preview project-card-half">
             <a
               href="https://real-time-chat-web-app-bqsb.onrender.com"
               className="project-preview-link"
@@ -329,6 +328,21 @@ function App() {
             </div>
           </a>
           <article className="project-card project-card-detail">
+            <p className="project-kicker">Cloud &amp; Data Engineering</p>
+            <h3>Cloud Database Migration</h3>
+            <ul className="project-highlights">
+              <li>Migrated a large-scale database to a cloud platform while minimizing downtime and data loss.</li>
+              <li>Collaborated with cross-functional teams to develop the migration plan and optimize performance.</li>
+              <li>Implemented robust testing strategies to validate data integrity and consistency.</li>
+            </ul>
+            <div className="tags">
+              <span className="tag">Database Migration</span>
+              <span className="tag">Cloud</span>
+              <span className="tag">Data Integrity</span>
+              <span className="tag">Testing</span>
+            </div>
+          </article>
+          <article className="project-card project-card-detail">
             <p className="project-kicker">DevOps &amp; Cloud Infrastructure</p>
             <h3>AWS CloudFormation</h3>
             <ul className="project-highlights">
@@ -369,7 +383,7 @@ function App() {
         <div className="skills-grid">
           <div className="skill-category">
             <h4>DevOps & Cloud</h4>
-            <p>Docker, Kubernetes, AWS, Oracle Cloud, CI/CD, IaC, Jenkins, Docker, Kubernetes</p>
+            <p>AWS, Oracle Cloud, Docker, Kubernetes, Terraform, CI/CD, IaC, Jenkins</p>
           </div>
           <div className="skill-category">
             <h4>Languages</h4>
@@ -493,9 +507,8 @@ function App() {
               className="cert-preview"
             />
             <span className="cert-label">AWS Certified Solutions Architect – Associate</span>
-            <span className="cert-meta">
-              Amazon Web Services · Aug 2026 – Aug 2029 · Validation no. 1a92e73b92144a53876233cf3007d617 · Verify →
-            </span>
+            <span className="cert-meta">Amazon Web Services · Aug 2026 · Verify →</span>
+            <span className="cert-meta cert-id">Validation no. 1a92e73b92144a53876233cf3007d617</span>
           </a>
           <a
             href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=6467BA695BF5817D6F80AA0B6E8E0EBE8E9E20A0E2DBCD1FFB6CAFC91157AD4B"
